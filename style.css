@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+}
+
+.phone-container {
+  margin: 70px auto;
+  padding: 0;
+  width: 325px;
+  height: 660px;
+  border: 4px solid rgb(80, 80, 80);
+  border-radius: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 10px;
+}
+.phone-container .container {
+  position: relative;
+  z-index: 1;
+  width: 325px;
+  height: 630px;
+  border-radius: 55px;
+  overflow: hidden;
+  padding: 50px 20px;
+}
+.phone-container .container .videoBg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: 55px;
+}
+.phone-container .container .videoBg video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.phone-container .content {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+.phone-container .content .context {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 20px;
+}
+.phone-container .content .context .btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  justify-self: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.phone-container .content .context .but {
+  width: 50px;
+  height: auto;
+  text-align: center;
+}
+.phone-container .content .context h5 {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.phone-container .content .context .btn1 {
+  background-image: url("../images/settings.png");
+}
+.phone-container .content .context .btn2 {
+  background-image: url("../images/calendar.png");
+}
+.phone-container .content .context .btn3 {
+  background-image: url("../images/alarm.png");
+}
+.phone-container .content .context .btn4 {
+  background-image: url("../images/camera.png");
+}
+.phone-container .content .context .btn5 {
+  background-image: url("../images/chrome.png");
+}
+.phone-container .content .context .btn6 {
+  background-image: url("../images/briefcase.png");
+}
+.phone-container .content .context .btn7 {
+  background-image: url("../images/clock.png");
+}
+.phone-container .content .context .btn8 {
+  background-image: url("../images/gallery.png");
+}
+.phone-container .content .context .btn9 {
+  background-image: url("../images/todo-list.png");
+}
+.phone-container .content .context .btn10 {
+  background-image: url("../images/language.png");
+}
+.phone-container .content .bottom {
+  margin-top: 250px;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.phone-container .content .bottom .btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  justify-self: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.phone-container .content .bottom .but1 {
+  background-image: url("../images/images (1).jpg");
+}
+.phone-container .content .bottom .but2 {
+  background-image: url("../images/images (2).jpg");
+}
+.phone-container .content .bottom .but3 {
+  background-image: url("../images/3da7b352e0afb625e50ee95a6470c2e7.jpg");
+}
+.phone-container .content .bottom .but4 {
+  background-image: url("../images/gallery.png");
+}
+.phone-container .clock.active {
+  display: block;
+  width: 325px;
+  height: 630px;
+  border-radius: 55px;
+  overflow: hidden;
+  padding: 50px 20px;
+  background-image: url("../images/time.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.phone-container .clock.active .center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.phone-container .clock.active h1 {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  padding: 20px 30px;
+  border-radius: 12px;
+  color: #fff;
+  width: -moz-fit-content;
+  width: fit-content;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  width: 300px;
+  text-align: center;
+  font-size: 40px;
+  margin-top: 200px;
+}
+
+.clearLS {
+  display: none;
+}
+
+.clearLS.act {
+  display: flex;
+  width: 100px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  border: none;
+  justify-content: center;
+  align-items: center;
+}
+.clearLS.act img {
+  width: 22px;
+  height: 22px;
+}
+
+.none {
+  display: none;
+}
+
+.chrome.start {
+  display: block;
+  width: 325px;
+  height: 630px;
+  border-radius: 55px;
+  overflow: hidden;
+  padding: 50px 20px;
+  background-image: url("../images/istockphoto-1459373176-612x612.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.clearCh {
+  display: none;
+}
+
+.clearCh.st {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  background-color: transparent;
+  cursor: pointer;
+  border: none;
+}
+.clearCh.st:hover {
+  background-color: red;
+}
+.clearCh.st img {
+  width: 22px;
+  height: 22px;
+}
+
+.n {
+  display: none;
+}
+
+.google {
+  display: none;
+}
+
+.google.begin {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  padding-top: 160px;
+}
+
+.google input {
+  width: 250px;
+  border: 1px solid black;
+  height: 40px;
+  border-radius: 22px;
+  padding: 10px;
+}
+
+.ToDo.lets {
+  display: flex;
+  width: 325px;
+  height: 630px;
+  border-radius: 55px;
+  overflow: hidden;
+  padding: 50px 20px;
+  background-image: url("../images/seamless-texture-white-cement-wall-rough-surface-with-space-text-backgroundx9_661047-2295.avif");
+  flex-direction: column;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.clearTo {
+  display: none;
+}
+
+.clearTo.get {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  background-color: transparent;
+  cursor: pointer;
+  border: none;
+}
+.clearTo.get:hover {
+  background-color: red;
+}
+.clearTo.get img {
+  width: 22px;
+  height: 22px;
+}
+
+.invisible {
+  display: none;
+}
+
+.TodoList {
+  display: none;
+}
+
+.ToDoList.go {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-right-radius: 12px;
+  border-top-left-radius: 12px;
+  width: 100%;
+  height: 50%;
+  background-image: url("../images/activity.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.box2 {
+  display: none;
+}
+
+.box2.b {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 5px;
+  overflow: auto;
+  width: 100%;
+  height: 50%;
+  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 12px;
+  color: white;
+  background-color: black;
+}
+
+.inputs {
+  display: none;
+}
+
+.inputs.s {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputs input {
+  width: 200px;
+  height: 30px;
+  border-radius: 4px;
+  border: none;
+}
+
+.inputs .btn {
+  width: 100%;
+  max-height: -moz-max-content;
+  max-height: max-content;
+  padding: 5px;
+  border: none;
+}
+
+.add {
+  background-color: green;
+  color: white;
+  cursor: pointer;
+}
+.add:hover {
+  background-color: rgb(6, 177, 6);
+}
+
+.remove {
+  background-color: red;
+  color: white;
+  cursor: pointer;
+}
+.remove:hover {
+  background-color: crimson;
+}
+
+.item {
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.selected {
+  background: white;
+  border: 2px solid white;
+  color: black;
+}
+
+label {
+  font-size: 20px;
+}/*# sourceMappingURL=style.css.map */
